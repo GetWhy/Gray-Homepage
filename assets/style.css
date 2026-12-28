@@ -260,22 +260,6 @@ h1 {
   color: var(--text-3);
 }
 
-.clock__term {
-  margin-left: 5px;
-  font-size: 12.5px;
-  color: var(--text-3);
-}
-
-.clock__term::before {
-  content: "·";
-  margin-right: 4px;
-  opacity: 0.6;
-}
-
-.clock__term:empty {
-  display: none;
-}
-
 .icon-btn {
   width: 30px;
   height: 30px;

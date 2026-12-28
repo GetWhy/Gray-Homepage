@@ -121,12 +121,8 @@
   function applyBackdrop() {
     var term = currentTerm();
     var year = meta.bgYear || 2025;
-    var label = document.getElementById("termLabel");
     var layer = document.getElementById("backdropImg");
 
-    if (label) {
-      label.textContent = term.name;
-    }
     if (!layer || meta.showBackdrop === false) {
       return;
     }
