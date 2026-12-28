@@ -80,6 +80,7 @@ window.NAV_DATA = {
         { name: "微信读书", url: "https://weread.qq.com", desc: "书架 · 划线" },
         { name: "知树阅读", url: "https://books.zhitree.cn", desc: "个人数字图书馆" },
         { name: "识典古籍", url: "https://www.shidianguji.com", desc: "古籍在线阅读" },
+        { name: "人生指南", url: "https://github.com/eternity4719/HowToLiveBetter", desc: "高性价比人生 · GitHub" },
         { name: "全历史", url: "https://www.allhistory.com", desc: "历史图谱" },
         { name: "江山时序", url: "https://deanchen.me", desc: "历史地图时间轴" },
         { name: "国家地理", url: "https://www.nationalgeographic.com", desc: "National Geographic" }
