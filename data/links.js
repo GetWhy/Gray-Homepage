@@ -20,7 +20,7 @@
 
 window.NAV_DATA = {
   meta: {
-    title: "阿莫的导航",
+    title: "Graya的导航",
     subtitle: "爱好 · 阅读 · 学习 · AI · 工具，一页到位",
     // 站点图标默认关闭：图标源 icons.duckduckgo.com 在国内多数网络下不可达，
     // 开启后加载失败会逐条回退首字母。能访问时改成 true 即可。
