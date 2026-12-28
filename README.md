@@ -2,6 +2,8 @@
 
 个人用的单页导航，纯静态、零构建、零依赖。部署到 GitHub Pages 后在任何设备打开同一个地址即可。
 
+在线地址：<https://getwhy.github.io/Gray-Homepage/>
+
 ## 目录
 
 ```
