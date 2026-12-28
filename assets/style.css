@@ -298,6 +298,15 @@ h1 {
   transform: rotate(18deg);
 }
 
+.icon-btn--repo svg {
+  fill: currentColor;
+  stroke: none;
+}
+
+.icon-btn--repo:hover svg {
+  transform: none;
+}
+
 [data-theme="light"] .icon-sun,
 [data-theme="dark"] .icon-moon {
   display: none;
